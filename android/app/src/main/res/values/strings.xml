@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SafeTour</string>
+    <string name="title_activity_main">SafeTour - Smart Tourist Safety</string>
+    <string name="package_name">app.lovable.303424ec0abb49a39c34a4c3d01b25dc</string>
+    <string name="custom_url_scheme">app.lovable.303424ec0abb49a39c34a4c3d01b25dc</string>
+</resources>
